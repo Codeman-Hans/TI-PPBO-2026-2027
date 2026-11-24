@@ -12,9 +12,4 @@ public class PersegiPanjang extends BangunDatar {
     public double hitungLuas() {
         return panjang * lebar;
     }
-
-    @Override
-    public double hitungKeliling() {
-        return 2 * (panjang + lebar);
-    }
 }
